@@ -1,91 +1,91 @@
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
 
-body {
-    background: #11111b;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-    min-height: 100vh;
-}
+    body {
+        background: #11111b;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        min-height: 100vh;
+    }
 
-header {
-    text-align: center;
-    padding: 35px 15px;
-    background: #191927;
-    border-bottom: 1px solid #39304f;
-}
+    header {
+        text-align: center;
+        padding: 35px 15px;
+        background: #191927;
+        border-bottom: 1px solid #39304f;
+    }
 
-header h1 {
-    color: #a78bfa;
-    letter-spacing: 4px;
-    margin-bottom: 10px;
-}
+    header h1 {
+        color: #a78bfa;
+        letter-spacing: 4px;
+        margin-bottom: 10px;
+    }
 
-header p {
-    color: #aaa5b9;
-}
+    header p {
+        color: #aaa5b9;
+    }
 
-.dice-container {
-    background: #1c1b2b;
-    max-width: 450px;
-    margin: 70px auto;
-    padding: 30px;
-    border: 1px solid #39304f;
-    border-radius: 15px;
-}
+    .dice-container {
+        background: #1c1b2b;
+        max-width: 450px;
+        margin: 70px auto;
+        padding: 30px;
+        border: 1px solid #39304f;
+        border-radius: 15px;
+    }
 
-h2 {
-    color: #c4b5fd;
-    text-align: center;
-    margin-bottom: 25px;
-}
+    h2 {
+        color: #c4b5fd;
+        text-align: center;
+        margin-bottom: 25px;
+    }
 
-label {
-    display: block;
-    margin: 18px 0 8px;
-}
+    label {
+        display: block;
+        margin: 18px 0 8px;
+    }
 
-select, input {
-    width: 100%;
-    padding: 12px;
-    background: #29273a;
-    color: white;
-    border: 1px solid #51436e;
-    border-radius: 7px;
-}
+    select, input {
+        width: 100%;
+        padding: 12px;
+        background: #29273a;
+        color: white;
+        border: 1px solid #51436e;
+        border-radius: 7px;
+    }
 
-button {
-    width: 100%;
-    padding: 14px;
-    margin-top: 25px;
-    background: #7c3aed;
-    color: white;
-    border: none;
-    border-radius: 7px;
-    font-weight: bold;
-    cursor: pointer;
-}
+    button {
+        width: 100%;
+        padding: 14px;
+        margin-top: 25px;
+        background: #7c3aed;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-weight: bold;
+        cursor: pointer;
+    }
 
-button:hover {
-    background: #6d28d9;
-}
+    button:hover {
+        background: #6d28d9;
+    }
 
-#result {
-    margin-top: 25px;
-    padding: 20px;
-    background: #29273a;
-    border-radius: 8px;
-    text-align: center;
-    color: #c4b5fd;
-    font-size: 20px;
-}
+    #result {
+        margin-top: 25px;
+        padding: 20px;
+        background: #29273a;
+        border-radius: 8px;
+        text-align: center;
+        color: #c4b5fd;
+        font-size: 20px;
+    }
 
-footer {
-    text-align: center;
-    color: #777;
-    padding: 20px;
-}
+    footer {
+        text-align: center;
+        color: #777;
+        padding: 20px;
+    }
