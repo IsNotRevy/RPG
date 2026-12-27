@@ -5,8 +5,13 @@ const modifier = document.getElementById("modifier");
 const rollButton = document.getElementById("rollButton");
 const result = document.getElementById("result");
 
-rollButton.addEventListener("click", function() {
+const history = document.getElementById("history");
+const clearHistory = document.getElementById("clearHistory");
+console.log("Botão limpar:", clearHistory);
 
+let rollsHistory = JSON.parse(localStorage.getItem("rollsHistory")) || [];
+
+rollButton.addEventListener("click", function() {
     const sides = Number(dice.value);
     const amount = Number(quantity.value);
     const bonus = Number(modifier.value);
@@ -32,4 +37,43 @@ rollButton.addEventListener("click", function() {
         <br>
         <strong>Resultado final: ${finalResult}</strong>
     `;
+
+    rollsHistory.unshift({
+        dice: `D${sides}`,
+        amount: amount,
+        rolls: rolls,
+        bonus: bonus,
+        total: finalResult,
+        time: new Date().toLocaleTimeString("pt-BR")
+    });
+
+        localStorage.setItem("rollsHistory", JSON.stringify(rollsHistory));
+
+    updateHistory();
 });
+
+function updateHistory() {
+    history.innerHTML = "";
+
+    rollsHistory.forEach(roll => {
+        const entry = document.createElement("div");
+
+        entry.innerHTML = `
+            <hr>
+            <p><strong>${roll.amount}x ${roll.dice}</strong> - ${roll.time}</p>
+            <p>Resultados: ${roll.rolls.join(" + ")}</p>
+            <p>Bônus: ${roll.bonus >= 0 ? "+" : ""}${roll.bonus}</p>
+            <strong>Total: ${roll.total}</strong>
+            <br><br>
+        `;
+
+        history.appendChild(entry);
+    });
+}
+
+clearHistory.addEventListener("click", function() {
+    rollsHistory = [];
+    localStorage.removeItem("rollsHistory");
+    history.innerHTML = "<p>Nenhuma rolagem registrada.</p>";
+});
+updateHistory();
